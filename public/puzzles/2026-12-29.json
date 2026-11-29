@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-29",
+  "sourceGameDate": "2025-05-22",
+  "pitches": [
+    {
+      "id": "2025-05-22-85",
+      "pitcher": "C. Rod\u00f3n",
+      "pitchType": "4-Seam Fastball",
+      "velo": 95.5,
+      "px": 0.965,
+      "pz": 2.171,
+      "szTop": 3.481,
+      "szBot": 1.65,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "2-1, 1 out",
+      "note": "Missed the outside corner by 1.6 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2025-05-22-1275",
+      "pitcher": "E. Bazardo",
+      "pitchType": "Sweeper",
+      "velo": 82.2,
+      "px": 0.085,
+      "pz": 1.59,
+      "szTop": 3.273,
+      "szBot": 1.492,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "1-0, 1 out",
+      "note": "Caught the bottom of the zone by 2.6 in. Both had it a strike.",
+      "mv": {
+        "sag": 0.6,
+        "curve": 2.1
+      }
+    },
+    {
+      "id": "2025-05-22-873",
+      "pitcher": "J. Flaherty",
+      "pitchType": "Knuckle Curve",
+      "velo": 74.4,
+      "px": -1.073,
+      "pz": 1.632,
+      "szTop": 3.149,
+      "szBot": 1.378,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "1-0, 2 outs",
+      "note": "Missed the outside corner by 2.9 in. Both had it a ball.",
+      "mv": {
+        "sag": 2.4,
+        "curve": 0.5
+      }
+    },
+    {
+      "id": "2025-05-22-947",
+      "pitcher": "C. Rodriguez",
+      "pitchType": "4-Seam Fastball",
+      "velo": 93.4,
+      "px": -0.956,
+      "pz": 3.311,
+      "szTop": 3.584,
+      "szBot": 1.678,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "0-0, 1 out",
+      "note": "Missed the outside corner by 1.5 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2025-05-22-2487",
+      "pitcher": "E. De Los Santos",
+      "pitchType": "4-Seam Fastball",
+      "velo": 96.2,
+      "px": 0.524,
+      "pz": 2.459,
+      "szTop": 3.496,
+      "szBot": 1.763,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-0, 1 out",
+      "note": "Caught the outside corner by 3.7 in. Both had it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    }
+  ]
+}
