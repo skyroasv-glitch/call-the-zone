@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-02",
+  "sourceGameDate": "2026-07-10",
+  "pitches": [
+    {
+      "id": "2026-07-10-2679",
+      "pitcher": "V. Mederos",
+      "pitchType": "Sinker",
+      "velo": 95.6,
+      "px": 0.732,
+      "pz": 2.292,
+      "szTop": 3.081,
+      "szBot": 1.555,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "0-0, 0 outs",
+      "note": "Caught the outside corner by 1.2 in \u2014 the umpire called it a ball.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    },
+    {
+      "id": "2026-07-10-3082",
+      "pitcher": "S. Hentges",
+      "pitchType": "Curveball",
+      "velo": 80.1,
+      "px": -1.164,
+      "pz": 3.32,
+      "szTop": 3.179,
+      "szBot": 1.604,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "1-2, 0 outs",
+      "note": "Missed the inside corner by 4.0 in. Both had it a ball.",
+      "mv": {
+        "sag": 2.4,
+        "curve": 0.5
+      }
+    },
+    {
+      "id": "2026-07-10-960",
+      "pitcher": "A. Nola",
+      "pitchType": "Knuckle Curve",
+      "velo": 77.7,
+      "px": -0.918,
+      "pz": 2.088,
+      "szTop": 3.303,
+      "szBot": 1.667,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "0-0, 2 outs",
+      "note": "Missed the outside corner by 1.1 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 2.4,
+        "curve": 0.5
+      }
+    },
+    {
+      "id": "2026-07-10-1112",
+      "pitcher": "J. Brito",
+      "pitchType": "4-Seam Fastball",
+      "velo": 94.8,
+      "px": 0.991,
+      "pz": 3.445,
+      "szTop": 3.256,
+      "szBot": 1.643,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "1-2, 2 outs",
+      "note": "Missed the outside corner by 1.9 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-07-10-3327",
+      "pitcher": "H. Brown",
+      "pitchType": "Knuckle Curve",
+      "velo": 83.5,
+      "px": 0.9,
+      "pz": 1.412,
+      "szTop": 3.196,
+      "szBot": 1.613,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "0-0, 0 outs",
+      "note": "Missed the bottom of the zone by 1.0 in. Both had it a ball.",
+      "mv": {
+        "sag": 2.4,
+        "curve": 0.5
+      }
+    }
+  ]
+}
