@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-04",
+  "sourceGameDate": "2026-08-02",
+  "pitches": [
+    {
+      "id": "2026-08-02-6",
+      "pitcher": "K. Freeland",
+      "pitchType": "Cutter",
+      "velo": 89.8,
+      "px": -0.415,
+      "pz": 3.534,
+      "szTop": 3.136,
+      "szBot": 1.583,
+      "hand": "L",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "0-0, 1 out",
+      "note": "Missed the top of the zone by 3.3 in. Both had it a ball.",
+      "mv": {
+        "sag": 0.4,
+        "curve": -0.7
+      }
+    },
+    {
+      "id": "2026-08-02-304",
+      "pitcher": "G. Williams",
+      "pitchType": "4-Seam Fastball",
+      "velo": 98.5,
+      "px": 0.232,
+      "pz": 3.538,
+      "szTop": 3.283,
+      "szBot": 1.657,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-0, 1 out",
+      "note": "Missed the top of the zone by 1.6 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-08-02-2826",
+      "pitcher": "H. Harris",
+      "pitchType": "4-Seam Fastball",
+      "velo": 95.6,
+      "px": 1.127,
+      "pz": 3.065,
+      "szTop": 3.272,
+      "szBot": 1.651,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "0-2, 0 outs",
+      "note": "Missed the outside corner by 3.6 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-08-02-2539",
+      "pitcher": "A. Kay",
+      "pitchType": "Sweeper",
+      "velo": 82.2,
+      "px": -0.63,
+      "pz": 2.88,
+      "szTop": 3.005,
+      "szBot": 1.517,
+      "hand": "L",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "0-0, 0 outs",
+      "note": "Caught the outside corner by 2.4 in \u2014 the umpire called it a ball.",
+      "mv": {
+        "sag": 0.6,
+        "curve": 2.1
+      }
+    },
+    {
+      "id": "2026-08-02-819",
+      "pitcher": "W. Ure\u00f1a",
+      "pitchType": "Sinker",
+      "velo": 99.4,
+      "px": 0.679,
+      "pz": 2.258,
+      "szTop": 3.128,
+      "szBot": 1.579,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-0, 2 outs",
+      "note": "Caught the outside corner by 1.8 in. Both had it a strike.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    }
+  ]
+}
