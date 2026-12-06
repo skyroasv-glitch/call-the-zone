@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-05",
+  "sourceGameDate": "2026-09-04",
+  "pitches": [
+    {
+      "id": "2026-09-04-1953",
+      "pitcher": "K. Montero",
+      "pitchType": "4-Seam Fastball",
+      "velo": 94.4,
+      "px": -0.804,
+      "pz": 1.411,
+      "szTop": 3.177,
+      "szBot": 1.603,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "3-1, 0 outs",
+      "note": "Missed the bottom of the zone by 0.9 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-09-04-1868",
+      "pitcher": "B. Snell",
+      "pitchType": "4-Seam Fastball",
+      "velo": 94.5,
+      "px": -0.701,
+      "pz": 2.685,
+      "szTop": 3.188,
+      "szBot": 1.609,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "1-0, 0 outs",
+      "note": "Caught the inside corner by 1.5 in. Both had it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-09-04-3204",
+      "pitcher": "B. Basso",
+      "pitchType": "4-Seam Fastball",
+      "velo": 92.7,
+      "px": 1.012,
+      "pz": 2.489,
+      "szTop": 2.965,
+      "szBot": 1.497,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "1-0, 2 outs",
+      "note": "Missed the outside corner by 2.2 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-09-04-1288",
+      "pitcher": "Y. Marte",
+      "pitchType": "Slider",
+      "velo": 83.7,
+      "px": -0.606,
+      "pz": 2.607,
+      "szTop": 3.281,
+      "szBot": 1.656,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "2-1, 2 outs",
+      "note": "Caught the outside corner by 2.7 in. Both had it a strike.",
+      "mv": {
+        "sag": 0.7,
+        "curve": -1.4
+      }
+    },
+    {
+      "id": "2026-09-04-3120",
+      "pitcher": "H. Gaddis",
+      "pitchType": "Slider",
+      "velo": 93.9,
+      "px": 0.541,
+      "pz": 1.591,
+      "szTop": 3.13,
+      "szBot": 1.579,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-0, 2 outs",
+      "note": "Caught the bottom of the zone by 1.6 in. Both had it a strike.",
+      "mv": {
+        "sag": 0.7,
+        "curve": -1.4
+      }
+    }
+  ]
+}
