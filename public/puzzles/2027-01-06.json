@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-06",
+  "sourceGameDate": "2026-05-05",
+  "pitches": [
+    {
+      "id": "2026-05-05-2980",
+      "pitcher": "A. Banda",
+      "pitchType": "Changeup",
+      "velo": 87.4,
+      "px": 0.883,
+      "pz": 2.561,
+      "szTop": 3.188,
+      "szBot": 1.609,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-0, 1 out",
+      "note": "Missed the outside corner by 0.6 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 1.2,
+        "curve": 0.7
+      }
+    },
+    {
+      "id": "2026-05-05-2848",
+      "pitcher": "R. Zeferjahn",
+      "pitchType": "Sinker",
+      "velo": 95.7,
+      "px": 0.044,
+      "pz": 3.323,
+      "szTop": 3.068,
+      "szBot": 1.548,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "0-0, 0 outs",
+      "note": "Missed the top of the zone by 1.6 in. Both had it a ball.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    },
+    {
+      "id": "2026-05-05-355",
+      "pitcher": "S. Kolek",
+      "pitchType": "4-Seam Fastball",
+      "velo": 93.0,
+      "px": -0.085,
+      "pz": 3.526,
+      "szTop": 3.188,
+      "szBot": 1.609,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "0-0, 2 outs",
+      "note": "Missed the top of the zone by 2.6 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-05-05-3435",
+      "pitcher": "N. Mears",
+      "pitchType": "Curveball",
+      "velo": 81.0,
+      "px": -0.399,
+      "pz": 1.284,
+      "szTop": 3.197,
+      "szBot": 1.614,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "0-0, 1 out",
+      "note": "Missed the bottom of the zone by 2.5 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 2.4,
+        "curve": 0.5
+      }
+    },
+    {
+      "id": "2026-05-05-524",
+      "pitcher": "G. Kirby",
+      "pitchType": "Sweeper",
+      "velo": 86.8,
+      "px": -1.096,
+      "pz": 2.474,
+      "szTop": 3.372,
+      "szBot": 1.702,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "0-0, 1 out",
+      "note": "Missed the outside corner by 3.2 in. Both had it a ball.",
+      "mv": {
+        "sag": 0.6,
+        "curve": 2.1
+      }
+    }
+  ]
+}
