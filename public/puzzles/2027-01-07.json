@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-07",
+  "sourceGameDate": "2026-07-30",
+  "pitches": [
+    {
+      "id": "2026-07-30-1558",
+      "pitcher": "H. Barco",
+      "pitchType": "Slider",
+      "velo": 82.7,
+      "px": -0.78,
+      "pz": 1.346,
+      "szTop": 3.287,
+      "szBot": 1.659,
+      "hand": "L",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "1-2, 0 outs",
+      "note": "Missed the bottom of the zone by 2.3 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 0.7,
+        "curve": -1.4
+      }
+    },
+    {
+      "id": "2026-07-30-438",
+      "pitcher": "R. V\u00e1squez",
+      "pitchType": "Sinker",
+      "velo": 94.6,
+      "px": 0.77,
+      "pz": 1.75,
+      "szTop": 3.224,
+      "szBot": 1.627,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "3-2, 2 outs",
+      "note": "Caught the inside corner by 0.7 in \u2014 the umpire called it a ball.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    },
+    {
+      "id": "2026-07-30-1712",
+      "pitcher": "C. Wilcox",
+      "pitchType": "Sinker",
+      "velo": 96.3,
+      "px": -0.95,
+      "pz": 3.63,
+      "szTop": 3.2,
+      "szBot": 1.615,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "3-0, 2 outs",
+      "note": "Missed the top of the zone by 3.7 in. Both had it a ball.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    },
+    {
+      "id": "2026-07-30-1037",
+      "pitcher": "N. McLean",
+      "pitchType": "Slider",
+      "velo": 85.3,
+      "px": 0.162,
+      "pz": 3.054,
+      "szTop": 3.221,
+      "szBot": 1.625,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "0-0, 2 outs",
+      "note": "Caught the top of the zone by 3.5 in. Both had it a strike.",
+      "mv": {
+        "sag": 0.7,
+        "curve": -1.4
+      }
+    },
+    {
+      "id": "2026-07-30-2651",
+      "pitcher": "H. Barco",
+      "pitchType": "4-Seam Fastball",
+      "velo": 93.4,
+      "px": -0.895,
+      "pz": 1.219,
+      "szTop": 3.047,
+      "szBot": 1.538,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "1-1, 0 outs",
+      "note": "Missed the bottom of the zone by 2.4 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    }
+  ]
+}
