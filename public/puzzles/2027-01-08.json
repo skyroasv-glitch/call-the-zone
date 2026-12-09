@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-08",
+  "sourceGameDate": "2026-06-10",
+  "pitches": [
+    {
+      "id": "2026-06-10-2183",
+      "pitcher": "J. Jones",
+      "pitchType": "Slider",
+      "velo": 89.9,
+      "px": -0.909,
+      "pz": 2.597,
+      "szTop": 3.351,
+      "szBot": 1.691,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "0-0, 2 outs",
+      "note": "Missed the outside corner by 1.0 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 0.7,
+        "curve": -1.4
+      }
+    },
+    {
+      "id": "2026-06-10-2476",
+      "pitcher": "R. Detmers",
+      "pitchType": "Curveball",
+      "velo": 72.7,
+      "px": 0.963,
+      "pz": 2.665,
+      "szTop": 3.181,
+      "szBot": 1.605,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "2-2, 0 outs",
+      "note": "Missed the outside corner by 1.6 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 2.4,
+        "curve": 0.5
+      }
+    },
+    {
+      "id": "2026-06-10-3100",
+      "pitcher": "S. Imanaga",
+      "pitchType": "Sweeper",
+      "velo": 80.9,
+      "px": 1.02,
+      "pz": 1.419,
+      "szTop": 3.179,
+      "szBot": 1.604,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "1-0, 2 outs",
+      "note": "Missed the outside corner by 2.3 in. Both had it a ball.",
+      "mv": {
+        "sag": 0.6,
+        "curve": 2.1
+      }
+    },
+    {
+      "id": "2026-06-10-871",
+      "pitcher": "J. Luzardo",
+      "pitchType": "Sweeper",
+      "velo": 87.4,
+      "px": 0.498,
+      "pz": 3.033,
+      "szTop": 3.217,
+      "szBot": 1.624,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "1-2, 0 outs",
+      "note": "Caught the top of the zone by 3.7 in. Both had it a strike.",
+      "mv": {
+        "sag": 0.6,
+        "curve": 2.1
+      }
+    },
+    {
+      "id": "2026-06-10-3371",
+      "pitcher": "M. Gore",
+      "pitchType": "4-Seam Fastball",
+      "velo": 95.2,
+      "px": 0.535,
+      "pz": 2.852,
+      "szTop": 3.262,
+      "szBot": 1.646,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "3-0, 1 out",
+      "note": "Caught the outside corner by 3.5 in. Both had it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    }
+  ]
+}
