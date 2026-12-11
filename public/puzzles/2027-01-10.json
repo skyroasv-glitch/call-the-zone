@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-10",
+  "sourceGameDate": "2026-07-31",
+  "pitches": [
+    {
+      "id": "2026-07-31-2824",
+      "pitcher": "T. Sugano",
+      "pitchType": "Cutter",
+      "velo": 88.8,
+      "px": -0.884,
+      "pz": 2.366,
+      "szTop": 3.013,
+      "szBot": 1.521,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "0-0, 2 outs",
+      "note": "Missed the outside corner by 0.7 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 0.4,
+        "curve": -0.7
+      }
+    },
+    {
+      "id": "2026-07-31-3626",
+      "pitcher": "W. Dion",
+      "pitchType": "4-Seam Fastball",
+      "velo": 92.3,
+      "px": -1.049,
+      "pz": 2.142,
+      "szTop": 3.091,
+      "szBot": 1.56,
+      "hand": "L",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "0-2, 1 out",
+      "note": "Missed the outside corner by 2.6 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-07-31-2218",
+      "pitcher": "N. Martinez",
+      "pitchType": "Changeup",
+      "velo": 77.0,
+      "px": 0.48,
+      "pz": 1.354,
+      "szTop": 3.216,
+      "szBot": 1.623,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "1-1, 0 outs",
+      "note": "Missed the bottom of the zone by 1.8 in. Both had it a ball.",
+      "mv": {
+        "sag": 1.2,
+        "curve": 0.7
+      }
+    },
+    {
+      "id": "2026-07-31-2344",
+      "pitcher": "J. Junk",
+      "pitchType": "4-Seam Fastball",
+      "velo": 94.1,
+      "px": 0.958,
+      "pz": 2.529,
+      "szTop": 3.31,
+      "szBot": 1.671,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-1, 1 out",
+      "note": "Missed the outside corner by 1.5 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-07-31-4133",
+      "pitcher": "J. Romano",
+      "pitchType": "Slider",
+      "velo": 83.2,
+      "px": 1.061,
+      "pz": 2.717,
+      "szTop": 3.312,
+      "szBot": 1.672,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "1-0, 0 outs",
+      "note": "Missed the outside corner by 2.8 in. Both had it a ball.",
+      "mv": {
+        "sag": 0.7,
+        "curve": -1.4
+      }
+    }
+  ]
+}
