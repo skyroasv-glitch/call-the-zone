@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-13",
+  "sourceGameDate": "2026-06-06",
+  "pitches": [
+    {
+      "id": "2026-06-06-38",
+      "pitcher": "N. Lodolo",
+      "pitchType": "4-Seam Fastball",
+      "velo": 93.6,
+      "px": -0.099,
+      "pz": 3.394,
+      "szTop": 3.138,
+      "szBot": 1.583,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-1, 0 outs",
+      "note": "Missed the top of the zone by 1.6 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-06-06-2668",
+      "pitcher": "D. Sommers",
+      "pitchType": "Sinker",
+      "velo": 94.8,
+      "px": -0.98,
+      "pz": 1.747,
+      "szTop": 3.214,
+      "szBot": 1.622,
+      "hand": "L",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "0-1, 0 outs",
+      "note": "Missed the outside corner by 1.8 in. Both had it a ball.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    },
+    {
+      "id": "2026-06-06-3138",
+      "pitcher": "C. Legumina",
+      "pitchType": "4-Seam Fastball",
+      "velo": 93.6,
+      "px": -1.093,
+      "pz": 3.224,
+      "szTop": 3.055,
+      "szBot": 1.542,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "1-1, 0 outs",
+      "note": "Missed the outside corner by 3.2 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-06-06-3424",
+      "pitcher": "R. O'Brien",
+      "pitchType": "Sweeper",
+      "velo": 83.1,
+      "px": -0.885,
+      "pz": 1.498,
+      "szTop": 3.367,
+      "szBot": 1.699,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "0-2, 1 out",
+      "note": "Missed the bottom of the zone by 1.0 in. Both had it a ball.",
+      "mv": {
+        "sag": 0.6,
+        "curve": 2.1
+      }
+    },
+    {
+      "id": "2026-06-06-659",
+      "pitcher": "B. Brown",
+      "pitchType": "4-Seam Fastball",
+      "velo": 95.9,
+      "px": 0.751,
+      "pz": 2.42,
+      "szTop": 3.251,
+      "szBot": 1.641,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "0-0, 0 outs",
+      "note": "Caught the outside corner by 0.9 in \u2014 the umpire called it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    }
+  ]
+}

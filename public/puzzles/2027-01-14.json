@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-14",
+  "sourceGameDate": "2026-05-16",
+  "pitches": [
+    {
+      "id": "2026-05-16-829",
+      "pitcher": "K. Teng",
+      "pitchType": "4-Seam Fastball",
+      "velo": 92.5,
+      "px": -1.03,
+      "pz": 2.032,
+      "szTop": 3.281,
+      "szBot": 1.656,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "1-0, 0 outs",
+      "note": "Missed the inside corner by 2.4 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-05-16-1595",
+      "pitcher": "S. Alcantara",
+      "pitchType": "Changeup",
+      "velo": 88.3,
+      "px": -1.001,
+      "pz": 2.504,
+      "szTop": 3.262,
+      "szBot": 1.646,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "0-0, 0 outs",
+      "note": "Missed the outside corner by 2.1 in. Both had it a ball.",
+      "mv": {
+        "sag": 1.2,
+        "curve": 0.7
+      }
+    },
+    {
+      "id": "2026-05-16-1763",
+      "pitcher": "N. Cameron",
+      "pitchType": "Changeup",
+      "velo": 83.0,
+      "px": 0.764,
+      "pz": 1.724,
+      "szTop": 3.173,
+      "szBot": 1.602,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "0-0, 1 out",
+      "note": "Caught the outside corner by 0.8 in \u2014 the umpire called it a ball.",
+      "mv": {
+        "sag": 1.2,
+        "curve": 0.7
+      }
+    },
+    {
+      "id": "2026-05-16-260",
+      "pitcher": "J. Soriano",
+      "pitchType": "Knuckle Curve",
+      "velo": 84.5,
+      "px": 0.233,
+      "pz": 1.231,
+      "szTop": 3.237,
+      "szBot": 1.633,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "0-0, 1 out",
+      "note": "Missed the bottom of the zone by 3.4 in. Both had it a ball.",
+      "mv": {
+        "sag": 2.4,
+        "curve": 0.5
+      }
+    },
+    {
+      "id": "2026-05-16-285",
+      "pitcher": "T. McDonald",
+      "pitchType": "Sinker",
+      "velo": 93.3,
+      "px": -0.714,
+      "pz": 3.243,
+      "szTop": 3.292,
+      "szBot": 1.661,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "0-0, 0 outs",
+      "note": "Caught the inside corner by 1.4 in \u2014 the umpire called it a ball.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    }
+  ]
+}
