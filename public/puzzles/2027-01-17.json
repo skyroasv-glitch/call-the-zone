@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-17",
+  "sourceGameDate": "2026-09-06",
+  "pitches": [
+    {
+      "id": "2026-09-06-1624",
+      "pitcher": "H. Smith",
+      "pitchType": "4-Seam Fastball",
+      "velo": 93.4,
+      "px": 0.921,
+      "pz": 2.797,
+      "szTop": 3.214,
+      "szBot": 1.622,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-1, 2 outs",
+      "note": "Missed the outside corner by 1.1 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-09-06-771",
+      "pitcher": "M. King",
+      "pitchType": "Sinker",
+      "velo": 93.7,
+      "px": 0.211,
+      "pz": 1.473,
+      "szTop": 3.299,
+      "szBot": 1.665,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "1-0, 1 out",
+      "note": "Missed the bottom of the zone by 0.9 in. Both had it a ball.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    },
+    {
+      "id": "2026-09-06-3965",
+      "pitcher": "K. Funderburk",
+      "pitchType": "Sinker",
+      "velo": 91.8,
+      "px": 0.883,
+      "pz": 2.737,
+      "szTop": 3.209,
+      "szBot": 1.619,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "3-0, 1 out",
+      "note": "Missed the outside corner by 0.6 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    },
+    {
+      "id": "2026-09-06-3558",
+      "pitcher": "J. Pintaro",
+      "pitchType": "4-Seam Fastball",
+      "velo": 95.1,
+      "px": 0.904,
+      "pz": 1.707,
+      "szTop": 3.291,
+      "szBot": 1.661,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "2-1, 1 out",
+      "note": "Missed the outside corner by 0.9 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-09-06-3232",
+      "pitcher": "B. Casta\u00f1o",
+      "pitchType": "Sinker",
+      "velo": 94.2,
+      "px": 0.963,
+      "pz": 1.886,
+      "szTop": 3.203,
+      "szBot": 1.617,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "3-2, 0 outs",
+      "note": "Missed the inside corner by 1.6 in. Both had it a ball.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    }
+  ]
+}
