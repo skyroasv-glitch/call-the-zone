@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-18",
+  "sourceGameDate": "2026-04-10",
+  "pitches": [
+    {
+      "id": "2026-04-10-3908",
+      "pitcher": "A. Uribe",
+      "pitchType": "Slider",
+      "velo": 84.6,
+      "px": 0.968,
+      "pz": 2.152,
+      "szTop": 3.247,
+      "szBot": 1.639,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-0, 0 outs",
+      "note": "Missed the outside corner by 1.7 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 0.7,
+        "curve": -1.4
+      }
+    },
+    {
+      "id": "2026-04-10-383",
+      "pitcher": "S. Matz",
+      "pitchType": "Sinker",
+      "velo": 92.4,
+      "px": -0.735,
+      "pz": 1.795,
+      "szTop": 3.083,
+      "szBot": 1.556,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-0, 0 outs",
+      "note": "Caught the inside corner by 1.1 in. Both had it a strike.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    },
+    {
+      "id": "2026-04-10-4018",
+      "pitcher": "J. Irvin",
+      "pitchType": "4-Seam Fastball",
+      "velo": 93.5,
+      "px": -1.059,
+      "pz": 2.918,
+      "szTop": 3.21,
+      "szBot": 1.62,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "2-0, 0 outs",
+      "note": "Missed the outside corner by 2.8 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-04-10-4043",
+      "pitcher": "B. Headrick",
+      "pitchType": "4-Seam Fastball",
+      "velo": 94.5,
+      "px": -0.08,
+      "pz": 1.859,
+      "szTop": 3.23,
+      "szBot": 1.63,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-1, 0 outs",
+      "note": "Caught the bottom of the zone by 4.2 in. Both had it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-04-10-444",
+      "pitcher": "D. May",
+      "pitchType": "Cutter",
+      "velo": 93.6,
+      "px": 0.891,
+      "pz": 1.642,
+      "szTop": 3.23,
+      "szBot": 1.63,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "3-0, 1 out",
+      "note": "Missed the outside corner by 0.7 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 0.4,
+        "curve": -0.7
+      }
+    }
+  ]
+}
