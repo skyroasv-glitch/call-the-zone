@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-21",
+  "sourceGameDate": "2026-08-22",
+  "pitches": [
+    {
+      "id": "2026-08-22-1858",
+      "pitcher": "P. Sandoval",
+      "pitchType": "Curveball",
+      "velo": 75.3,
+      "px": -0.755,
+      "pz": 3.266,
+      "szTop": 3.205,
+      "szBot": 1.618,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "0-0, 0 outs",
+      "note": "Caught the top of the zone by 0.7 in \u2014 the umpire called it a ball.",
+      "mv": {
+        "sag": 2.4,
+        "curve": 0.5
+      }
+    },
+    {
+      "id": "2026-08-22-4026",
+      "pitcher": "R. Rolison",
+      "pitchType": "4-Seam Fastball",
+      "velo": 95.7,
+      "px": 0.568,
+      "pz": 3.565,
+      "szTop": 3.19,
+      "szBot": 1.61,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "0-0, 2 outs",
+      "note": "Missed the top of the zone by 3.0 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-08-22-1977",
+      "pitcher": "L. Henderson",
+      "pitchType": "4-Seam Fastball",
+      "velo": 94.4,
+      "px": -0.494,
+      "pz": 1.701,
+      "szTop": 3.092,
+      "szBot": 1.56,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "0-1, 2 outs",
+      "note": "Caught the bottom of the zone by 3.1 in. Both had it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-08-22-2717",
+      "pitcher": "D. Hall",
+      "pitchType": "Sinker",
+      "velo": 96.8,
+      "px": -0.852,
+      "pz": 1.409,
+      "szTop": 3.181,
+      "szBot": 1.606,
+      "hand": "L",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "1-2, 2 outs",
+      "note": "Missed the bottom of the zone by 0.9 in. Both had it a ball.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    },
+    {
+      "id": "2026-08-22-2480",
+      "pitcher": "A. Warren",
+      "pitchType": "4-Seam Fastball",
+      "velo": 93.8,
+      "px": -0.698,
+      "pz": 1.499,
+      "szTop": 3.34,
+      "szBot": 1.686,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "0-0, 1 out",
+      "note": "Missed the bottom of the zone by 0.8 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    }
+  ]
+}
