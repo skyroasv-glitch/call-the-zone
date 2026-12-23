@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-22",
+  "sourceGameDate": "2026-06-16",
+  "pitches": [
+    {
+      "id": "2026-06-16-2860",
+      "pitcher": "A. Houser",
+      "pitchType": "Changeup",
+      "velo": 84.2,
+      "px": -1.176,
+      "pz": 1.801,
+      "szTop": 3.372,
+      "szBot": 1.702,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "0-2, 0 outs",
+      "note": "Missed the outside corner by 4.2 in. Both had it a ball.",
+      "mv": {
+        "sag": 1.2,
+        "curve": 0.7
+      }
+    },
+    {
+      "id": "2026-06-16-1864",
+      "pitcher": "K. Senga",
+      "pitchType": "4-Seam Fastball",
+      "velo": 95.0,
+      "px": -0.285,
+      "pz": 1.56,
+      "szTop": 3.096,
+      "szBot": 1.563,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "2-1, 2 outs",
+      "note": "Caught the bottom of the zone by 1.4 in \u2014 the umpire called it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-06-16-1160",
+      "pitcher": "R. Ray",
+      "pitchType": "4-Seam Fastball",
+      "velo": 91.9,
+      "px": 0.651,
+      "pz": 3.145,
+      "szTop": 3.137,
+      "szBot": 1.583,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "3-1, 0 outs",
+      "note": "Caught the top of the zone by 1.4 in. Both had it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-06-16-4097",
+      "pitcher": "J. Luzardo",
+      "pitchType": "Changeup",
+      "velo": 86.5,
+      "px": 0.683,
+      "pz": 1.487,
+      "szTop": 3.055,
+      "szBot": 1.542,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "0-1, 0 outs",
+      "note": "Caught the bottom of the zone by 0.8 in \u2014 the umpire called it a ball.",
+      "mv": {
+        "sag": 1.2,
+        "curve": 0.7
+      }
+    },
+    {
+      "id": "2026-06-16-2652",
+      "pitcher": "E. Cabrera",
+      "pitchType": "Sinker",
+      "velo": 97.4,
+      "px": -1.075,
+      "pz": 2.855,
+      "szTop": 3.179,
+      "szBot": 1.604,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "0-0, 0 outs",
+      "note": "Missed the inside corner by 3.0 in. Both had it a ball.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    }
+  ]
+}
