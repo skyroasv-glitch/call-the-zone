@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-24",
+  "sourceGameDate": "2026-04-22",
+  "pitches": [
+    {
+      "id": "2026-04-22-2137",
+      "pitcher": "T. Mahle",
+      "pitchType": "4-Seam Fastball",
+      "velo": 92.9,
+      "px": 0.673,
+      "pz": 2.892,
+      "szTop": 3.237,
+      "szBot": 1.633,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "1-1, 1 out",
+      "note": "Caught the outside corner by 1.9 in \u2014 the umpire called it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-04-22-3898",
+      "pitcher": "E. Lauer",
+      "pitchType": "Curveball",
+      "velo": 73.9,
+      "px": 0.928,
+      "pz": 2.178,
+      "szTop": 3.305,
+      "szBot": 1.668,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-0, 1 out",
+      "note": "Missed the outside corner by 1.2 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 2.4,
+        "curve": 0.5
+      }
+    },
+    {
+      "id": "2026-04-22-200",
+      "pitcher": "J. Soriano",
+      "pitchType": "Knuckle Curve",
+      "velo": 84.5,
+      "px": -0.607,
+      "pz": 2.983,
+      "szTop": 3.191,
+      "szBot": 1.61,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-0, 2 outs",
+      "note": "Caught the inside corner by 2.7 in. Both had it a strike.",
+      "mv": {
+        "sag": 2.4,
+        "curve": 0.5
+      }
+    },
+    {
+      "id": "2026-04-22-1800",
+      "pitcher": "K. Jansen",
+      "pitchType": "Cutter",
+      "velo": 91.5,
+      "px": -0.205,
+      "pz": 3.098,
+      "szTop": 3.087,
+      "szBot": 1.558,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "2-0, 2 outs",
+      "note": "Caught the top of the zone by 1.3 in. Both had it a strike.",
+      "mv": {
+        "sag": 0.4,
+        "curve": -0.7
+      }
+    },
+    {
+      "id": "2026-04-22-4133",
+      "pitcher": "S. Okert",
+      "pitchType": "4-Seam Fastball",
+      "velo": 89.6,
+      "px": -0.881,
+      "pz": 2.352,
+      "szTop": 3.023,
+      "szBot": 1.525,
+      "hand": "L",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "1-0, 0 outs",
+      "note": "Missed the outside corner by 0.6 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    }
+  ]
+}
