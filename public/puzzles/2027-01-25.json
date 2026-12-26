@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-25",
+  "sourceGameDate": "2026-07-22",
+  "pitches": [
+    {
+      "id": "2026-07-22-574",
+      "pitcher": "M. Keller",
+      "pitchType": "Slider",
+      "velo": 87.6,
+      "px": 0.074,
+      "pz": 1.434,
+      "szTop": 3.281,
+      "szBot": 1.656,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "2-2, 1 out",
+      "note": "Missed the bottom of the zone by 1.2 in. Both had it a ball.",
+      "mv": {
+        "sag": 0.7,
+        "curve": -1.4
+      }
+    },
+    {
+      "id": "2026-07-22-3538",
+      "pitcher": "H. Dobbins",
+      "pitchType": "Sweeper",
+      "velo": 81.6,
+      "px": -0.742,
+      "pz": 2.636,
+      "szTop": 3.29,
+      "szBot": 1.66,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "0-1, 2 outs",
+      "note": "Caught the outside corner by 1.0 in \u2014 the umpire called it a ball.",
+      "mv": {
+        "sag": 0.6,
+        "curve": 2.1
+      }
+    },
+    {
+      "id": "2026-07-22-1364",
+      "pitcher": "P. Lambert",
+      "pitchType": "4-Seam Fastball",
+      "velo": 92.3,
+      "px": -0.736,
+      "pz": 2.753,
+      "szTop": 3.086,
+      "szBot": 1.557,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "0-1, 1 out",
+      "note": "Caught the outside corner by 1.1 in. Both had it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-07-22-4601",
+      "pitcher": "A. Morejon",
+      "pitchType": "Sinker",
+      "velo": 99.7,
+      "px": 0.045,
+      "pz": 2.994,
+      "szTop": 3.206,
+      "szBot": 1.618,
+      "hand": "L",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "2-0, 0 outs",
+      "note": "Caught the top of the zone by 4.0 in. Both had it a strike.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    },
+    {
+      "id": "2026-07-22-105",
+      "pitcher": "C. Scott",
+      "pitchType": "4-Seam Fastball",
+      "velo": 95.5,
+      "px": 0.946,
+      "pz": 2.021,
+      "szTop": 3.374,
+      "szBot": 1.703,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "2-2, 1 out",
+      "note": "Missed the outside corner by 1.4 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    }
+  ]
+}
