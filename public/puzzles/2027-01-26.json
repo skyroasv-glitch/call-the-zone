@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-26",
+  "sourceGameDate": "2026-08-05",
+  "pitches": [
+    {
+      "id": "2026-08-05-2596",
+      "pitcher": "C. Bradford",
+      "pitchType": "4-Seam Fastball",
+      "velo": 89.5,
+      "px": -1.082,
+      "pz": 2.287,
+      "szTop": 3.217,
+      "szBot": 1.624,
+      "hand": "L",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "0-0, 2 outs",
+      "note": "Missed the outside corner by 3.0 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-08-05-3350",
+      "pitcher": "K. Ginkel",
+      "pitchType": "4-Seam Fastball",
+      "velo": 95.8,
+      "px": -0.684,
+      "pz": 3.176,
+      "szTop": 3.189,
+      "szBot": 1.61,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "1-0, 1 out",
+      "note": "Caught the top of the zone by 1.6 in \u2014 the umpire called it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-08-05-1438",
+      "pitcher": "J. Lopez",
+      "pitchType": "Slider",
+      "velo": 74.5,
+      "px": 0.472,
+      "pz": 1.249,
+      "szTop": 3.166,
+      "szBot": 1.598,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "1-2, 2 outs",
+      "note": "Missed the bottom of the zone by 2.7 in. Both had it a ball.",
+      "mv": {
+        "sag": 0.7,
+        "curve": -1.4
+      }
+    },
+    {
+      "id": "2026-08-05-1526",
+      "pitcher": "S. Gray",
+      "pitchType": "Sinker",
+      "velo": 91.3,
+      "px": -0.728,
+      "pz": 3.3,
+      "szTop": 3.296,
+      "szBot": 1.664,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "3-1, 2 outs",
+      "note": "Caught the outside corner by 1.2 in \u2014 the umpire called it a ball.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    },
+    {
+      "id": "2026-08-05-4276",
+      "pitcher": "S. Okert",
+      "pitchType": "Slider",
+      "velo": 81.3,
+      "px": -1.081,
+      "pz": 2.017,
+      "szTop": 3.091,
+      "szBot": 1.56,
+      "hand": "L",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "0-0, 0 outs",
+      "note": "Missed the inside corner by 3.0 in. Both had it a ball.",
+      "mv": {
+        "sag": 0.7,
+        "curve": -1.4
+      }
+    }
+  ]
+}
