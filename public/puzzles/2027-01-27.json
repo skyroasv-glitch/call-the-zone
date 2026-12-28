@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-27",
+  "sourceGameDate": "2026-05-02",
+  "pitches": [
+    {
+      "id": "2026-05-02-2430",
+      "pitcher": "E. Hancock",
+      "pitchType": "4-Seam Fastball",
+      "velo": 95.9,
+      "px": -1.06,
+      "pz": 3.35,
+      "szTop": 3.191,
+      "szBot": 1.61,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "0-1, 1 out",
+      "note": "Missed the outside corner by 2.8 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-05-02-3555",
+      "pitcher": "S. Burke",
+      "pitchType": "Knuckle Curve",
+      "velo": 78.8,
+      "px": -0.192,
+      "pz": 1.407,
+      "szTop": 3.32,
+      "szBot": 1.676,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "2-0, 2 outs",
+      "note": "Missed the bottom of the zone by 1.8 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 2.4,
+        "curve": 0.5
+      }
+    },
+    {
+      "id": "2026-05-02-1714",
+      "pitcher": "K. Montero",
+      "pitchType": "Sinker",
+      "velo": 93.9,
+      "px": 0.917,
+      "pz": 1.576,
+      "szTop": 3.281,
+      "szBot": 1.656,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "3-1, 1 out",
+      "note": "Missed the outside corner by 1.1 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    },
+    {
+      "id": "2026-05-02-1101",
+      "pitcher": "C. Mlodzinski",
+      "pitchType": "Curveball",
+      "velo": 83.0,
+      "px": 0.922,
+      "pz": 3.042,
+      "szTop": 3.391,
+      "szBot": 1.711,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "2-0, 2 outs",
+      "note": "Missed the inside corner by 1.1 in. Both had it a ball.",
+      "mv": {
+        "sag": 2.4,
+        "curve": 0.5
+      }
+    },
+    {
+      "id": "2026-05-02-2362",
+      "pitcher": "C. Phillips",
+      "pitchType": "4-Seam Fastball",
+      "velo": 97.8,
+      "px": 1.019,
+      "pz": 1.472,
+      "szTop": 3.335,
+      "szBot": 1.683,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "2-2, 1 out",
+      "note": "Missed the outside corner by 2.3 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    }
+  ]
+}
