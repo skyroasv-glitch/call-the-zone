@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-30",
+  "sourceGameDate": "2026-08-31",
+  "pitches": [
+    {
+      "id": "2026-08-31-862",
+      "pitcher": "C. Holmes",
+      "pitchType": "Changeup",
+      "velo": 86.8,
+      "px": -0.744,
+      "pz": 1.675,
+      "szTop": 3.217,
+      "szBot": 1.624,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "1-0, 1 out",
+      "note": "Caught the outside corner by 1.0 in \u2014 the umpire called it a ball.",
+      "mv": {
+        "sag": 1.2,
+        "curve": 0.7
+      }
+    },
+    {
+      "id": "2026-08-31-2019",
+      "pitcher": "J. deGrom",
+      "pitchType": "Slider",
+      "velo": 90.5,
+      "px": 0.925,
+      "pz": 2.394,
+      "szTop": 3.195,
+      "szBot": 1.612,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-0, 0 outs",
+      "note": "Missed the outside corner by 1.2 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 0.7,
+        "curve": -1.4
+      }
+    },
+    {
+      "id": "2026-08-31-3052",
+      "pitcher": "J. Garcia",
+      "pitchType": "4-Seam Fastball",
+      "velo": 94.1,
+      "px": -0.519,
+      "pz": 1.595,
+      "szTop": 3.285,
+      "szBot": 1.658,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "0-0, 2 outs",
+      "note": "Caught the bottom of the zone by 0.7 in. Both had it a strike.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-08-31-2585",
+      "pitcher": "D. Smith",
+      "pitchType": "4-Seam Fastball",
+      "velo": 94.8,
+      "px": -1.056,
+      "pz": 1.415,
+      "szTop": 3.125,
+      "szBot": 1.577,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "ball",
+      "situation": "0-0, 2 outs",
+      "note": "Missed the outside corner by 2.7 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    },
+    {
+      "id": "2026-08-31-1790",
+      "pitcher": "R. Gusto",
+      "pitchType": "4-Seam Fastball",
+      "velo": 95.8,
+      "px": 0.971,
+      "pz": 1.831,
+      "szTop": 3.188,
+      "szBot": 1.609,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "1-0, 2 outs",
+      "note": "Missed the outside corner by 1.7 in. Both had it a ball.",
+      "mv": {
+        "sag": -0.35,
+        "curve": 0.3
+      }
+    }
+  ]
+}
