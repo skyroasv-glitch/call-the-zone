@@ -1,0 +1,101 @@
+{
+  "date": "2027-01-31",
+  "sourceGameDate": "2026-06-14",
+  "pitches": [
+    {
+      "id": "2026-06-14-2653",
+      "pitcher": "S. Arrighetti",
+      "pitchType": "Sinker",
+      "velo": 92.6,
+      "px": -1.0,
+      "pz": 3.2,
+      "szTop": 3.262,
+      "szBot": 1.646,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "1-1, 2 outs",
+      "note": "Missed the inside corner by 2.1 in. Both had it a ball.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    },
+    {
+      "id": "2026-06-14-3252",
+      "pitcher": "T. Antone",
+      "pitchType": "Curveball",
+      "velo": 80.2,
+      "px": -0.582,
+      "pz": 2.417,
+      "szTop": 3.317,
+      "szBot": 1.674,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "0-1, 1 out",
+      "note": "Caught the outside corner by 3.0 in. Both had it a strike.",
+      "mv": {
+        "sag": 2.4,
+        "curve": 0.5
+      }
+    },
+    {
+      "id": "2026-06-14-270",
+      "pitcher": "M. Mikolas",
+      "pitchType": "Sinker",
+      "velo": 94.3,
+      "px": -0.156,
+      "pz": 3.347,
+      "szTop": 3.133,
+      "szBot": 1.581,
+      "hand": "R",
+      "stand": "L",
+      "umpCall": "strike",
+      "situation": "1-0, 2 outs",
+      "note": "Missed the top of the zone by 1.1 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 1.0,
+        "curve": -0.9
+      }
+    },
+    {
+      "id": "2026-06-14-3667",
+      "pitcher": "B. Baker",
+      "pitchType": "Changeup",
+      "velo": 88.2,
+      "px": 0.824,
+      "pz": 1.167,
+      "szTop": 3.17,
+      "szBot": 1.6,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "ball",
+      "situation": "0-2, 0 outs",
+      "note": "Missed the bottom of the zone by 3.7 in. Both had it a ball.",
+      "mv": {
+        "sag": 1.2,
+        "curve": 0.7
+      }
+    },
+    {
+      "id": "2026-06-14-3017",
+      "pitcher": "B. Baker",
+      "pitchType": "Changeup",
+      "velo": 89.8,
+      "px": 0.469,
+      "pz": 3.57,
+      "szTop": 3.244,
+      "szBot": 1.637,
+      "hand": "R",
+      "stand": "R",
+      "umpCall": "strike",
+      "situation": "1-2, 1 out",
+      "note": "Missed the top of the zone by 2.5 in \u2014 the umpire called it a strike.",
+      "mv": {
+        "sag": 1.2,
+        "curve": 0.7
+      }
+    }
+  ]
+}
